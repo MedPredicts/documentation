@@ -1,11 +1,23 @@
 # AI use log
 
-Required by the Capstone Project rules: tool, purpose, parts of the work, and key prompts. Every team member adds their own entries. Undisclosed AI use gives 0 for the assignment.
+Required by the Capstone Project rules: tool, purpose, parts of the work, and key prompts. Undisclosed AI use gives 0 for the assignment.
 
-| Date | Member | Tool | Purpose | Parts of the work | Key prompt (short) | Human check |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-18 | Sanat Bogenbayev | Claude (Anthropic), Claude Code desktop app | Structure PA1 against the rubric; condense existing team documents (01–11, pre-defence report) into an English report; format tables; check that cited DOIs resolve | `pa1/PA1_MedPredict_Report.docx`, `pa1/project-charter.md`, `pa1/task-board.md`, this file, README PA1 section | "Prepare PA1 (Problem Definition and Related Work) for our diploma capstone from the assignment, our project report and the documentation repository, very clean" | All numbers, interview findings and sources taken from team documents and verified publications; team reviews every section before submission |
-| _to add_ | _member_ | _tool_ | _purpose_ | _files / sections_ | _prompt_ | _how checked_ |
+**AI tool used by the team: Claude Code (Anthropic) only.** No other AI tools were used.
+
+| Period | Member | Tool | Purpose | Parts of the work | Human check |
+| --- | --- | --- | --- | --- | --- |
+| Oct 2026 (pre-defence) | Team | Claude Code | Drafting and editing project documentation; Russian Markdown conversion of Word documents; consistency checks between documents, Jira and repositories | Documents 01–11, `Jira_сверка_2026-10-22.md`, README files, project report of 24 Oct 2026 | Team reviewed content; interview answers, experiment numbers and supervisor feedback come from team records, not from AI |
+| Oct 2026 (pre-defence) | Team | Claude Code | Coding assistance | Frontend, backend and ML code (exact commits to be listed by each member below) | Code reviewed in pull requests and covered by tests |
+| 2026-12-18 | Sanat Bogenbayev | Claude Code | Structure PA1 against the rubric; condense team documents into the English PA1 report; map Jira tasks to the capstone plan; check that cited DOIs resolve | `pa1/PA1_MedPredict_Report.docx`, `pa1/project-charter.md`, `pa1/task-board.md`, this file, README PA1 section | Facts, numbers and sources taken from team documents and verified publications; team reviews every section |
+
+## Key prompts
+
+| Date | Member | Prompt (short) |
+| --- | --- | --- |
+| 2026-12-18 | Sanat | "Prepare PA1 (Problem Definition and Related Work) for our diploma capstone from the assignment, our project report and the documentation repository, very clean." |
+| 2026-12-18 | Sanat | "Black text on a white background, no coloured fills." · "Remove the supervisor, add the MedPredict logo." · "Push and set the pa1 tag." |
+| 2026-12-18 | Sanat | "Are these Jira tasks enough? Our AI log — everything is Claude Code." |
+| _add_ | _member_ | _key prompts used for code and pre-defence documents_ |
 
 ## Rules we follow
 
