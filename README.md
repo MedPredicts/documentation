@@ -2,7 +2,7 @@
 
 ## Capstone Project 2026 — PA2. Project Plan, Requirements and Design
 
-Sanat's sections are below. Architecture, ADRs and the proof of concept (Oralkhan) and the evaluation plan and risk register (Ali) are added by their owners.
+Sanat's and Ali's sections are below. Architecture, ADRs and the proof of concept (Oralkhan) are added by their owner.
 
 | PA2 section | Evidence |
 | --- | --- |
@@ -10,6 +10,10 @@ Sanat's sections are below. Architecture, ADRs and the proof of concept (Oralkha
 | Requirements and backlog | [docs/srs.md](docs/srs.md) · [docs/traceability.md](docs/traceability.md) · [docs/backlog.md](docs/backlog.md) |
 | Use case diagram | [drawio](diagrams/use-case.drawio) · [PNG](diagrams/use-case.png) |
 | UX | [docs/ux.md](docs/ux.md) |
+| Evaluation protocol and test plan | [docs/evaluation-protocol.md](docs/evaluation-protocol.md) · [docs/verification-plan.md](docs/verification-plan.md) |
+| Risk register | [docs/risk-register.md](docs/risk-register.md) |
+| Model bundle class diagram | [drawio](diagrams/model-bundle-class.drawio) · [PNG](diagrams/model-bundle-class.png) |
+| ML pipeline activity diagram | [drawio](diagrams/ml-pipeline-activity.drawio) · [PNG](diagrams/ml-pipeline-activity.png) |
 | Project plan | [docs/project-plan.md](docs/project-plan.md) · [docs/plan-baseline.xlsx](docs/plan-baseline.xlsx) |
 | Supervisor feedback | [pa2/supervisor-feedback.md](pa2/supervisor-feedback.md) |
 | MTR demo script | [mtr/demo-script.md](mtr/demo-script.md) |

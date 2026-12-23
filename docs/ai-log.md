@@ -2,7 +2,7 @@
 
 Required by the Capstone Project rules: tool, purpose, parts of the work, and key prompts. Undisclosed AI use gives 0 for the assignment.
 
-**AI tool used by the team: Claude Code (Anthropic) only.** No other AI tools were used.
+**AI tools used by the team: Claude Code and Claude (Anthropic).** No other AI tools were used.
 
 | Period | Member | Tool | Purpose | Parts of the work | Human check |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@ Required by the Capstone Project rules: tool, purpose, parts of the work, and ke
 | Oct 2026 (pre-defence) | Team | Claude Code | Coding assistance | Frontend, backend and ML code (exact commits to be listed by each member below) | Code reviewed in pull requests and covered by tests |
 | 2026-12-18 | Sanat Bogenbayev | Claude Code | Structure PA1 against the rubric; condense team documents into the English PA1 report; map Jira tasks to the capstone plan; check that cited DOIs resolve | `pa1/PA1_MedPredict_Report.docx`, `pa1/project-charter.md`, `pa1/task-board.md`, this file, README PA1 section | Facts, numbers and sources taken from team documents and verified publications; team reviews every section |
 | 2026-12-23 | Sanat Bogenbayev | Claude Code | Compare the PA2 and MTR criteria with the team plan and the repositories; draft Sanat's PA2 sections; use case diagram and module selection mockup; model error on the result page, tests and frontend CI; MTR demo script | `docs/srs.md`, `docs/traceability.md`, `docs/backlog.md`, `docs/project-plan.md`, `docs/plan-baseline.xlsx`, `docs/ux.md`, `diagrams/use-case.*`, `ux/mockups/`, `pa2/`, `mtr/`; frontend branch `claude/project-thread-7uzv0d` | To be reviewed by Sanat; hours to be confirmed by each owner |
+| 2026-12-24 | Ali Baimen | Claude (Anthropic) | Read the PA2 and MTR task list and the four repositories; draft Ali's PA2 sections, two diagrams and the risk register; write the ml-ai code, tests, data cards and model cards; run the M1 experiment and a rehearsal of M2 on invented data; guide Ali through the M2 run on his computer and fix a file reading error; write the results into the documents | `docs/evaluation-protocol.md`, `docs/verification-plan.md`, `docs/risk-register.md`, `diagrams/model-bundle-class.*`, `diagrams/ml-pipeline-activity.*`, Ali's parts of `pa2/PA2_MedPredict_Report.docx`; the ml-ai repository | To be reviewed by Ali. M2 was trained and tested by Ali on NHANES. Metrics come from running the code, not from generated text |
 
 ## Key prompts
 
@@ -19,6 +20,7 @@ Required by the Capstone Project rules: tool, purpose, parts of the work, and ke
 | 2026-12-18 | Sanat | "Black text on a white background, no coloured fills." · "Remove the supervisor, add the MedPredict logo." · "Push and set the pa1 tag." |
 | 2026-12-18 | Sanat | "Are these Jira tasks enough? Our AI log — everything is Claude Code." |
 | 2026-12-23 | Sanat | "Tomorrow is the capstone defence. Finish the second and third assignments. Check the criteria against our plan, then do my part." · "Do only my part." (translated from Russian) |
+| 2026-12-24 | Ali | "Look at these requirements and tell me what I have to do." · "Provide me everything that I need to do, read this GitHub and give me code." |
 | _add_ | _member_ | _key prompts used for code and pre-defence documents_ |
 
 ## Rules we follow
