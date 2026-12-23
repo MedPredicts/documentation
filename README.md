@@ -1,5 +1,37 @@
 # Документация MedPredict
 
+## Capstone Project 2026 — PA2. Project Plan, Requirements and Design
+
+Sanat's and Ali's sections are below. Architecture, ADRs and the proof of concept (Oralkhan) are added by their owner.
+
+| PA2 section | Evidence |
+| --- | --- |
+| Report (Word) | [pa2/PA2_MedPredict_Report.docx](pa2/PA2_MedPredict_Report.docx) |
+| Requirements and backlog | [docs/srs.md](docs/srs.md) · [docs/traceability.md](docs/traceability.md) · [docs/backlog.md](docs/backlog.md) |
+| Use case diagram | [drawio](diagrams/use-case.drawio) · [PNG](diagrams/use-case.png) |
+| UX | [docs/ux.md](docs/ux.md) |
+| Evaluation protocol and test plan | [docs/evaluation-protocol.md](docs/evaluation-protocol.md) · [docs/verification-plan.md](docs/verification-plan.md) |
+| Risk register | [docs/risk-register.md](docs/risk-register.md) |
+| Model bundle class diagram | [drawio](diagrams/model-bundle-class.drawio) · [PNG](diagrams/model-bundle-class.png) |
+| ML pipeline activity diagram | [drawio](diagrams/ml-pipeline-activity.drawio) · [PNG](diagrams/ml-pipeline-activity.png) |
+| Project plan | [docs/project-plan.md](docs/project-plan.md) · [docs/plan-baseline.xlsx](docs/plan-baseline.xlsx) |
+| Supervisor feedback | [pa2/supervisor-feedback.md](pa2/supervisor-feedback.md) |
+| MTR demo script | [mtr/demo-script.md](mtr/demo-script.md) |
+
+## Capstone Project 2026 — PA1. Problem Definition and Related Work
+
+| PA1 requirement | Evidence |
+| --- | --- |
+| Report (Word) | [pa1/PA1_MedPredict_Report.docx](pa1/PA1_MedPredict_Report.docx) |
+| Charter, proposal and scope | [pa1/project-charter.md](pa1/project-charter.md) · [01 Предложение проекта](01_Предложение_проекта.md) |
+| Evidence of relevance | [02 Интервью](02_Интервью.md) (3 transcripts) · [11 Отзыв руководителя](11_Журнал_отзывов_руководителя.md) |
+| Literature review with analysis table | Report, Section 3 · [03 Обзор литературы](03_Обзор_литературы.md) |
+| System and technology comparisons | Report, Sections 4–5 · [04](04_Сравнение_существующих_систем.md) · [05](05_Сравнение_технологий.md) |
+| Task board and responsibilities | [Jira MED board 2](https://medpredict.atlassian.net/jira/software/projects/MED/boards/2) · [pa1/task-board.md](pa1/task-board.md) |
+| AI Use Statement and prompts | Report, Section 8 · [docs/ai-log.md](docs/ai-log.md) |
+
+Submitted version: Git tag [`pa1`](https://github.com/MedPredicts/documentation/tree/pa1). Earlier pre-defence versions: `pre-defense-1`, `prob-period-1`.
+
 ## 1. Проект и краткое описание
 
 **MedPredict** — учебный исследовательский прототип для оценки и прогнозирования числовых медицинских показателей с помощью нейронных сетей и сравнения с базовыми методами. Тема диплома: «Разработка интеллектуальной системы прогнозирования медицинских показателей на основе нейронных сетей». Этот репозиторий содержит проектную документацию, интервью, архитектурные схемы и итоговый отчёт; код приложения размещён отдельно.
@@ -8,7 +40,7 @@
 
 Этот комплект объединяет навигацию по документам, три интервью, редактируемые диаграммы и итоговый отчёт. Ссылки на Markdown ведут в ветку `main` репозитория документации; изображения, исходники диаграмм и отчёт доступны по относительным путям внутри репозитория.
 
-Содержание README: [1. Проект](#1-проект-и-краткое-описание) · [2. Проблема и результат](#2-проблема-пользователи-и-ожидаемые-результаты) · [3. Команда](#3-команда-и-научный-руководитель) · [4. Статус](#4-текущее-состояние-и-ограничения) · [5. Стек](#5-выбранный-технологический-стек) · [6. Ссылки и документы](#6-ссылки-документы-и-материалы) · [7. Запуск и проверки](#7-установка-запуск-и-проверки).
+Содержание README: [PA1](#capstone-project-2026--pa1-problem-definition-and-related-work) · [1. Проект](#1-проект-и-краткое-описание) · [2. Проблема и результат](#2-проблема-пользователи-и-ожидаемые-результаты) · [3. Команда](#3-команда-и-научный-руководитель) · [4. Статус](#4-текущее-состояние-и-ограничения) · [5. Стек](#5-выбранный-технологический-стек) · [6. Ссылки и документы](#6-ссылки-документы-и-материалы) · [7. Запуск и проверки](#7-установка-запуск-и-проверки).
 
 ## 2. Проблема, пользователи и ожидаемые результаты
 
