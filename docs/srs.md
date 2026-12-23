@@ -10,7 +10,7 @@ Users: medical students, trainee nurses, data-science students and researchers. 
 
 Interfaces: `GET /api/v1/model/info` and `POST /api/v1/predictions`, see the [API contract](https://github.com/MedPredicts/frontend/blob/main/docs/api-contract.md).
 
-Priorities use MoSCoW. Status is as of 23 December 2026.
+Priorities use MoSCoW. Status is as of 24 December 2026.
 
 ## 2. Functional requirements
 
@@ -25,7 +25,7 @@ Priorities use MoSCoW. Status is as of 23 December 2026.
 | FR-07 | Show the result in context | Must | Value, unit, model version, submitted inputs and warning are visible; editing the form hides the result | AT-07 | Implemented |
 | FR-08 | Export the received result to PDF | Should | The PDF repeats language, inputs, units, result and warning; no second POST is sent | AT-08 | Implemented |
 | FR-09 | Support Russian, Kazakh and English | Should | All client texts are translated; input survives a language change; Accept-Language reaches the backend | AT-09 | Implemented |
-| FR-10 | Estimate current SBP with the trained M2 model | Must | The onnx profile returns a value from the checksum-verified bundle; Python and Java differ by at most 0.01 mmHg on 20 or more vectors | AT-10 | In progress |
+| FR-10 | Estimate current SBP with the trained M2 model | Must | The onnx profile returns a value from the checksum-verified bundle; Python and Java differ by at most 0.01 mmHg on 20 or more vectors | AT-10 | Implemented for M2 |
 | FR-11 | Keep account and history disabled | Won't | The pages explain that the function is unavailable; no control simulates success | AT-11 | Implemented |
 | FR-12 | Choose module M1 or M2 | Must | The user sees the name, target and unit of each module; switching loads other metadata and clears input and result | AT-12 | Planned, Weeks 7-8 |
 | FR-13 | Show that a model is unavailable | Must | HTTP 503 MODEL_UNAVAILABLE blocks the form and is explained; no number is shown | AT-13 | Implemented for M2 |

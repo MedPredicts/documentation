@@ -13,11 +13,11 @@ Owner: Sanat Bogenbayev. Use cases are in [use-case.png](../diagrams/use-case.pn
 | FR-07 | UC-C | ResultPanel | AT-07 | api.spec: trained current estimate | Implemented |
 | FR-08 | UC-E | pdf/report.ts | AT-08 | report.test; api.spec: real PDF exports the existing response | Implemented |
 | FR-09 | UC-A | i18n | AT-09 | i18n.test; api.spec: selected UI language | Implemented |
-| FR-10 | UC-C | OnnxPredictionModel | AT-10 | backend-model.integration.spec; OnnxBundleIntegrationTest | In progress |
+| FR-10 | UC-C | OnnxPredictionModel | AT-10 | backend-model.integration.spec; OnnxBundleIntegrationTest | Implemented for M2 |
 | FR-11 | none (excluded) | AuthPage, AccountPage, HistoryPage | AT-11 | demo.spec: unavailable account actions | Implemented |
 | FR-12 | UC-F | new: module catalogue | AT-12 | new Vitest and Playwright tests | Planned, Weeks 7-8 |
 | FR-13 | UC-F | PredictionPage; UnavailablePredictionModel | AT-13 | api.spec: MODEL_UNAVAILABLE; OnnxUnavailableApiTest | Implemented for M2 |
-| FR-14 | UC-C | ResultPanel, InformationPage | AT-14 | api.spec: v2 result shows its measured error; report.test | In review |
+| FR-14 | UC-C | ResultPanel, InformationPage | AT-14 | api.spec: v3 result shows its measured error; report.test | In review |
 | NFR-01 | all | http.ts, NoStoreInterceptor | AT-15 | storage checks in api.spec and demo.spec | Implemented |
 | NFR-02 | UC-C | contract.ts, OnnxModelLoader | AT-13, AT-04 | api.test; OnnxPredictionModelTest | Implemented |
 | NFR-03 | all | Field, ResultPanel | AT-16 | demo.spec: keyboard navigation; new axe test | Partly: keyboard yes, axe planned (Week 9) |
@@ -29,4 +29,4 @@ Owner: Sanat Bogenbayev. Use cases are in [use-case.png](../diagrams/use-case.pn
 | NFR-09 | UC-C | backend | AT-21 | latency script output | Planned |
 | NFR-10 | none | GitHub Actions | AT-22 | PR history | Backend CI on main; frontend CI in review; reviews not consistent |
 
-"Implemented" means that code and an automated test exist in a repository. "In review" means a branch that is not merged. AT-10 needs the trained M2 bundle, which is not published yet: without it the browser scenario was run only with the synthetic ONNX test fixture of the backend.
+"Implemented" means that code and an automated test exist in a repository. "In review" means a branch that is not merged. AT-10 passed on 24 December 2026 with the published bundle `MedPredict-SBP-mlp-v3`: 4 of 4 browser scenarios, and 24 of 24 parity cases with a largest difference of 0.000011 mmHg. It is run by hand; CI does not have the bundle.
