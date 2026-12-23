@@ -1,5 +1,19 @@
 # Документация MedPredict
 
+## Capstone Project 2026 — PA2. Project Plan, Requirements and Design
+
+Sanat's sections are below. Architecture, ADRs and the proof of concept (Oralkhan) and the evaluation plan and risk register (Ali) are added by their owners.
+
+| PA2 section | Evidence |
+| --- | --- |
+| Report (Word) | [pa2/PA2_MedPredict_Report.docx](pa2/PA2_MedPredict_Report.docx) |
+| Requirements and backlog | [docs/srs.md](docs/srs.md) · [docs/traceability.md](docs/traceability.md) · [docs/backlog.md](docs/backlog.md) |
+| Use case diagram | [drawio](diagrams/use-case.drawio) · [PNG](diagrams/use-case.png) |
+| UX | [docs/ux.md](docs/ux.md) |
+| Project plan | [docs/project-plan.md](docs/project-plan.md) · [docs/plan-baseline.xlsx](docs/plan-baseline.xlsx) |
+| Supervisor feedback | [pa2/supervisor-feedback.md](pa2/supervisor-feedback.md) |
+| MTR demo script | [mtr/demo-script.md](mtr/demo-script.md) |
+
 ## Capstone Project 2026 — PA1. Problem Definition and Related Work
 
 | PA1 requirement | Evidence |
