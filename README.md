@@ -23,6 +23,7 @@ Sections by Sanat, Oralkhan and Ali are below.
 | Project plan | [docs/project-plan.md](docs/project-plan.md) · [docs/plan-baseline.xlsx](docs/plan-baseline.xlsx) |
 | Supervisor feedback | [pa2/supervisor-feedback.md](pa2/supervisor-feedback.md) |
 | MTR demo script | [mtr/demo-script.md](mtr/demo-script.md) |
+| MTR progress report | [mtr/MTR_Progress_Report.docx](mtr/MTR_Progress_Report.docx) |
 
 ## Capstone Project 2026 — PA1. Problem Definition and Related Work
 

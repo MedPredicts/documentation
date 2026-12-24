@@ -29,7 +29,7 @@ Priorities use MoSCoW. Status is as of 24 December 2026.
 | FR-11 | Keep account and history disabled | Won't | The pages explain that the function is unavailable; no control simulates success | AT-11 | Implemented |
 | FR-12 | Choose module M1 or M2 | Must | The user sees the name, target and unit of each module; switching loads other metadata and clears input and result | AT-12 | Planned, Weeks 7-8 |
 | FR-13 | Show that a model is unavailable | Must | HTTP 503 MODEL_UNAVAILABLE blocks the form and is explained; no number is shown | AT-13 | Implemented for M2 |
-| FR-14 | Show the measured model error | Must | The M2 result and PDF show the test MAE and the failure at SBP of 150 mmHg or more, only for the exact model version | AT-14 | In review |
+| FR-14 | Show the measured model error | Must | The M2 result and PDF show the test MAE and the failure at SBP of 150 mmHg or more, only for the exact model version | AT-14 | Implemented for M2 |
 
 ## 3. Non-functional requirements
 
@@ -44,7 +44,7 @@ Priorities use MoSCoW. Status is as of 24 December 2026.
 | NFR-07 | Honest meaning | Must | 4 of 5 participants say that the value is an estimate, not a measurement or diagnosis | AT-20 | Texts done, study planned (Week 9) |
 | NFR-08 | Secure deployment | Should | HTTPS, exact CORS origins and no secrets in VITE_* variables | AT-23 | CORS done, deployment not planned yet |
 | NFR-09 | Response time | Must | p95 of 500 ms or less for 30 warm requests on the documented machine | AT-21 | Planned |
-| NFR-10 | Checked changes | Must | Every pull request passes CI and has an approving review by another member | AT-22 | Backend CI on main; frontend CI in review; reviews not consistent |
+| NFR-10 | Checked changes | Must | Every pull request passes CI and has an approving review by another member | AT-22 | CI on main in both repositories; reviews not consistent |
 
 ## 4. Check against ISO/IEC/IEEE 29148:2018
 
