@@ -15,4 +15,3 @@ Full text: [document 11](../11_Журнал_отзывов_руководите�
 
 ## Feedback on PA2
 
-No feedback on the PA2 package has been recorded yet. Add the date, the comment and the change here after the supervisor answers.
