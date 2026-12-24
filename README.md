@@ -2,7 +2,7 @@
 
 ## Capstone Project 2026 — PA2. Project Plan, Requirements and Design
 
-Sanat's and Ali's sections are below. Architecture, ADRs and the proof of concept (Oralkhan) are added by their owner.
+Sections by Sanat, Oralkhan and Ali are below.
 
 | PA2 section | Evidence |
 | --- | --- |
@@ -12,6 +12,12 @@ Sanat's and Ali's sections are below. Architecture, ADRs and the proof of concep
 | UX | [docs/ux.md](docs/ux.md) |
 | Evaluation protocol and test plan | [docs/evaluation-protocol.md](docs/evaluation-protocol.md) · [docs/verification-plan.md](docs/verification-plan.md) |
 | Risk register | [docs/risk-register.md](docs/risk-register.md) |
+| Architecture and ISO/IEC/IEEE 42010 mapping | [docs/architecture.md](docs/architecture.md) |
+| Architecture decisions | [ADR-001](docs/adr/ADR-001.md) · [ADR-002](docs/adr/ADR-002.md) |
+| Context diagram | [drawio](diagrams/context.drawio) · [PNG](diagrams/context.png) |
+| Component diagram | [drawio](diagrams/component.drawio) · [PNG](diagrams/component.png) |
+| Deployment diagram | [drawio](diagrams/deployment.drawio) · [PNG](diagrams/deployment.png) |
+| Sequence diagram | [drawio](diagrams/sequence.drawio) · [PNG](diagrams/sequence.png) |
 | Model bundle class diagram | [drawio](diagrams/model-bundle-class.drawio) · [PNG](diagrams/model-bundle-class.png) |
 | ML pipeline activity diagram | [drawio](diagrams/ml-pipeline-activity.drawio) · [PNG](diagrams/ml-pipeline-activity.png) |
 | Project plan | [docs/project-plan.md](docs/project-plan.md) · [docs/plan-baseline.xlsx](docs/plan-baseline.xlsx) |
