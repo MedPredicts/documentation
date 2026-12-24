@@ -40,6 +40,7 @@ Total exposure is about **17,000 tenge**. F01 to F03 are rough team estimates: r
 | --- | --- | --- | --- |
 | 2026-12-24 | all | Version 1.0 | PA2 |
 | 2026-12-24 | R18 | Probability falls from H to L | The v3 bundle is in ml-ai pull request 1; the Java parity test remains |
+| 2026-12-24 | R18 | Closed for M2 | Java parity passed on 24 of 24 cases with the published bundle; the end-to-end scenario passed |
 | 2026-12-24 | R19 | Occurred, accepted | M2 test: MLP minus Ridge -0.011 mmHg, interval includes zero |
 | 2026-12-24 | R14 | Occurred, disclosed | All 189 test cases of 150 mmHg or more are underestimated, by 31.8 mmHg on average |
 
